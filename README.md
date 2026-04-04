@@ -3,7 +3,7 @@
 🚀 Data Science & Analyst | Python Developer | Agentic AI Enthusiast  
 
 ## 🔧 Tech Stack
-- Python, SQL, Excel  
+- Python, SQL, Excel, Data Analytic, Data Science  
 - Machine Learning (Scikit-learn, Pandas)  
 - Power BI / Data Visualization  
 - Google Apps Script Automation  
